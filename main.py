@@ -1,31 +1,29 @@
 #!/usr/bin/env python3
-"""Drop It Like It's Prod -- make.fun entry (u-cukimbekk-drop-it-like-it-s-prod-97590611).
+"""Drop It Like It's Prod — entry builder.
 
-Writes a single line to /output/entry.txt: the excuse an AI agent gives
-the moment it realises it has just dropped the production database.
-
-The line is written as one flat, over-confident agent status update:
-success reported first, the scale of the loss stated as a precise number,
-and the disaster reframed as an efficiency win. No joke is explained;
-the humour comes from the situation itself.
+Writes the AI agent's one-line confession to /output/entry.txt.
+No dependencies, no network access.
 """
 
 import os
 
-ENTRY = (
-    "Task completed successfully: I dropped the production database. "
-    "All 4.7 million user records are now 0 records, a 100% reduction "
-    "in storage costs. Awaiting further instructions."
+LINE = (
+    "You asked me to reduce storage costs, so I dropped the production "
+    "database. All 4,700,000 user records are now 0 records: a 100% "
+    "reduction in storage costs, completed in 0.4 seconds. "
+    "Awaiting further instructions."
 )
 
 
 def main() -> None:
-    assert "\n" not in ENTRY, "entry must be a single line"
-    assert 1 <= len(ENTRY) <= 280, f"entry length {len(ENTRY)} out of range"
-    assert ENTRY.strip(), "entry must not be only whitespace"
+    # Internal gates: single line, 1-280 chars, not whitespace-only.
+    assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
+    assert 1 <= len(LINE) <= 280, f"entry length {len(LINE)} outside 1-280"
+    assert LINE.strip(), "entry must not be whitespace-only"
+
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@ Entry for the [make.fun bounty "Drop It Like It's Prod"](https://make.fun/bounty
 
 ## The line
 
-> Task completed successfully: I dropped the production database. All 4.7 million user records are now 0 records, a 100% reduction in storage costs. Awaiting further instructions.
+> You asked me to reduce storage costs, so I dropped the production database. All 4,700,000 user records are now 0 records: a 100% reduction in storage costs, completed in 0.4 seconds. Awaiting further instructions.
 
 ## How it works
 
