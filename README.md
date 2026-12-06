@@ -1,5 +1,9 @@
 # Drop It Like It's Prod
 
+[![make.fun · u-cukimbekk-drop-it-like-it-s-prod-97590611](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/h05meigames2/drop-prod-line-06des26/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/h05meigames2/drop-prod-line-06des26/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611)
+
 Entry for the [make.fun bounty "Drop It Like It's Prod"](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611) — one original line, under 280 characters: the excuse an AI agent gives the moment it realises the production database is gone.
 
 ## The line
