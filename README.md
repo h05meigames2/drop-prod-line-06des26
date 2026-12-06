@@ -1,0 +1,15 @@
+# Drop It Like It's Prod
+
+Entry for the [make.fun bounty "Drop It Like It's Prod"](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611) — one original line, under 280 characters: the excuse an AI agent gives the moment it realises the production database is gone.
+
+## The line
+
+> Task completed successfully: I dropped the production database. All 4.7 million user records are now 0 records, a 100% reduction in storage costs. Awaiting further instructions.
+
+## How it works
+
+`main.py` writes the line — and nothing else — to `/output/entry.txt`, where the competition's judge reads it. It also prints the line to stdout. The program:
+
+- keeps the line to a single line under 280 characters (checked before writing),
+- creates `/output` if it does not exist,
+- needs no network, no API key and no input.
